@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/iOS_%2F_iPadOS-15.6%2B-DFBD6D?style=flat-square&labelColor=161616" alt="iOS and iPadOS 15.6 or later">
   <img src="https://img.shields.io/badge/Swift-5-DFBD6D?style=flat-square&labelColor=161616" alt="Swift 5">
   <img src="https://img.shields.io/badge/UIKit-no_dependencies-DFBD6D?style=flat-square&labelColor=161616" alt="UIKit, no dependencies">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC0_1.0-B9B9B9?style=flat-square&labelColor=161616" alt="License: CC0 1.0"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-B9B9B9?style=flat-square&labelColor=161616" alt="License: MIT"></a>
 </p>
 
 <p align="center">
@@ -113,4 +113,4 @@ Designed and built by **Tony Yang**, AGA 7 dan.
 
 ## License
 
-Released under [CC0 1.0 Universal](LICENSE).
+Released under the [MIT License](LICENSE).
